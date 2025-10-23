@@ -1,0 +1,22 @@
+# Dirsearch started Thu Oct 23 10:25:00 2025 as: /usr/lib/python3/dist-packages/dirsearch/dirsearch.py -u 127.0.0.1
+
+403   274B   http://127.0.0.1/.ht_wsr.txt
+403   274B   http://127.0.0.1/.htaccess.bak1
+403   274B   http://127.0.0.1/.htaccess.orig
+403   274B   http://127.0.0.1/.htaccess.save
+403   274B   http://127.0.0.1/.htaccess_extra
+403   274B   http://127.0.0.1/.htaccess_orig
+403   274B   http://127.0.0.1/.htaccess_sc
+403   274B   http://127.0.0.1/.htaccessBAK
+403   274B   http://127.0.0.1/.htaccessOLD
+403   274B   http://127.0.0.1/.htaccessOLD2
+403   274B   http://127.0.0.1/.htm
+403   274B   http://127.0.0.1/.html
+403   274B   http://127.0.0.1/.htpasswd_test
+403   274B   http://127.0.0.1/.htpasswds
+403   274B   http://127.0.0.1/.httr-oauth
+403   274B   http://127.0.0.1/.htaccess.sample
+403   274B   http://127.0.0.1/.php
+301   311B   http://127.0.0.1/javascript    -> REDIRECTS TO: http://127.0.0.1/javascript/
+200     2KB  http://127.0.0.1/server-status
+200     2KB  http://127.0.0.1/server-status/

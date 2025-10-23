@@ -1,0 +1,8 @@
+# Nmap 7.95 scan initiated Sat Oct 18 02:30:28 2025 as: /usr/lib/nmap/nmap --privileged -sV -sC --min-rate 2500 -oN /home/kali/Desktop/Projects/LazyPlayer/recon/initial 10.0.160.75
+Nmap scan report for 10.0.160.75
+Host is up (0.15s latency).
+All 1000 scanned ports on 10.0.160.75 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Oct 18 02:30:32 2025 -- 1 IP address (1 host up) scanned in 3.41 seconds

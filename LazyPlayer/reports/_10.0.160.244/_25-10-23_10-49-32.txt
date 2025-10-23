@@ -1,0 +1,19 @@
+# Dirsearch started Thu Oct 23 10:50:01 2025 as: /usr/lib/python3/dist-packages/dirsearch/dirsearch.py -u 10.0.160.244
+
+403   277B   http://10.0.160.244/.htaccess.bak1
+403   277B   http://10.0.160.244/.ht_wsr.txt
+403   277B   http://10.0.160.244/.htaccess.orig
+403   277B   http://10.0.160.244/.htaccess.sample
+403   277B   http://10.0.160.244/.htaccess.save
+403   277B   http://10.0.160.244/.htaccess_orig
+403   277B   http://10.0.160.244/.htaccess_extra
+403   277B   http://10.0.160.244/.htaccessBAK
+403   277B   http://10.0.160.244/.htaccess_sc
+403   277B   http://10.0.160.244/.htaccessOLD2
+403   277B   http://10.0.160.244/.htaccessOLD
+403   277B   http://10.0.160.244/.htpasswd_test
+403   277B   http://10.0.160.244/.htpasswds
+403   277B   http://10.0.160.244/.html
+403   277B   http://10.0.160.244/.httr-oauth
+403   277B   http://10.0.160.244/.htm
+403   277B   http://10.0.160.244/.php
